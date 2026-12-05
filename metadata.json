@@ -1,0 +1,6 @@
+{
+  "name": "The Explorer's Dash",
+  "description": "Voice-controlled Neon Vector endless runner and interactive English speaking adventure across 8 explorer worlds.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
